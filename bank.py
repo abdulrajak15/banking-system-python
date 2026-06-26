@@ -1,7 +1,7 @@
 """
 Banking System - Console App
 Cognetix Technology Internship | Project 1 (Level 1)
-Author  : [Your Name]
+Author  : Shaik Abdul Rajak
 Language: Python 3.x
 Storage : account.json
 """
