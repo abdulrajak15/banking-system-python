@@ -1,0 +1,17 @@
+{
+    "balance": 50.0,
+    "transactions": [
+        {
+            "type": "DEPOSIT",
+            "amount": 100.0,
+            "balance": 100.0,
+            "timestamp": "2026-06-26 15:34:44"
+        },
+        {
+            "type": "WITHDRAW",
+            "amount": 50.0,
+            "balance": 50.0,
+            "timestamp": "2026-06-26 15:34:58"
+        }
+    ]
+}
